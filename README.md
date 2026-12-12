@@ -21,6 +21,19 @@ Meus projetos partem de uma pergunta de negócio, usam dados oficiais e terminam
 
 ## Projetos em destaque
 
+### [Quem usa IA no Brasil: a IA se espalha rápido, mas de forma desigual](https://github.com/pedrodalapacha/quem-usa-ia-no-brasil)
+
+[![Relatório Power BI: quem usa IA no Brasil](https://raw.githubusercontent.com/pedrodalapacha/quem-usa-ia-no-brasil/main/docs/img/painel_tela1_introducao.png)](https://github.com/pedrodalapacha/quem-usa-ia-no-brasil)
+
+**Pergunta:** quanto cresce o uso de IA no Brasil, e para quem?
+
+- O Brasil está acima da média mundial no uso de IA (**20,2% contra 18,8%**), mas no meio da América Latina. Dentro do país, **escolaridade e idade** são o que mais separa quem usa de quem não usa: com o resto do perfil igual, ter curso superior soma **+28 pontos** na chance de usar. Nas empresas, o uso subiu de **12,9% para 17,5%** em um ano e chega a **49,5%** nas grandes.
+- Microdados da **TIC Domicílios 2025 e da TIC Empresas 2024–2025** (Cetic.br) e dados da **Microsoft AI Diffusion**. As tabelas oficiais são reproduzidas até a **4ª casa decimal**.
+- Margens de erro com **200 pesos de réplica**, e **regressão logística** com efeitos marginais e correção para múltiplos testes.
+- Relatório em **Power BI** com 6 telas, gerado por script (PBIP), com [PDF](https://github.com/pedrodalapacha/quem-usa-ia-no-brasil/blob/main/docs/painel_quem_usa_ia.pdf) para quem não tem Power BI.
+
+`Python` `pandas` `statsmodels` `DuckDB` `SQL` `Excel` `Power BI (PBIP)` `amostragem complexa`
+
 ### [Emprego no RS depois da enchente de 2024](https://github.com/pedrodalapacha/emprego-rs-pos-enchente)
 
 [![Relatório Power BI: o choque no emprego](https://raw.githubusercontent.com/pedrodalapacha/emprego-rs-pos-enchente/main/powerbi/design/previas/tela_01_choque.png)](https://github.com/pedrodalapacha/emprego-rs-pos-enchente)
