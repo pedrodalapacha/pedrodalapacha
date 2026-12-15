@@ -2,7 +2,7 @@
 
 **Analista de dados** · Python, SQL, Power BI e Excel, usando IA como ferramenta de trabalho · Porto Alegre, RS
 
-Estudei Antropologia na UFSC (2011 a 2016, sem concluir) e venho do empreendedorismo, como autônomo na Kombuchas La Pacha. Hoje trabalho como analista de dados freelance: desenvolvi o painel de metas de vendas usado pela gestão de uma franqueada de cosméticos com 10 lojas.
+Estudei Antropologia na UFSC (2011 a 2016, incompleto) e venho do empreendedorismo, como autônomo na Kombuchas La Pacha. Hoje trabalho como analista de dados freelance: desenvolvi o painel de metas de vendas usado pela gestão de uma franqueada de cosméticos com 10 lojas.
 
 Meus projetos partem de uma pergunta de negócio, usam dados oficiais e terminam em recomendações, com cada número conferido contra a fonte.
 
